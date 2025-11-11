@@ -1,0 +1,103 @@
+/* Global container */
+.container {
+    margin-top: 5px;
+}
+
+/* Gradient title */
+.text-gradient {
+    background: linear-gradient(to right, #6a11cd, #2575fc);
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn-lg {
+    font-size: 1.25rem;
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.4rem;
+    margin-top: 20px;
+    transition: transform 0.2s ease-in-out;
+}
+.btn-lg:hover {
+    transform: scale(1.05);
+}
+
+/* Modal content styling */
+.modal-content {
+    background: #fff;
+    border-radius: 0.6rem;  
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+/* Fade + slide animations */
+.custom-fade .modal-dialog {
+    transform: translateY(-30px);
+    transition: transform 0.3s ease-out;
+}
+.custom-fade.show .modal-dialog {
+    transform: translateY(0);
+}
+.animate-modal {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Modal headers (unique gradients) */
+#basicModal .modal-header {
+    background: linear-gradient(to right, #6a11cd, #2575fc);
+    color: #fff;
+}
+#largeModal .modal-header {
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    color: #fff;
+}
+#smallModal .modal-header {
+    background: linear-gradient(to right, #11998e, #38ef7d);
+    color: #fff;
+}
+
+/* Buttons themed to modal */
+#basicModal .btn-primary {
+    background: linear-gradient(to right, #6a11cd, #2575fc);
+    border: none;
+}
+#largeModal .btn-primary {
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    border: none;
+}
+#smallModal .btn-primary {
+    background: linear-gradient(to right, #11998e, #38ef7d);
+    border: none;
+}
+
+/* Hover effect */
+#basicModal .btn-primary:hover { filter: brightness(0.9); }
+#largeModal .btn-primary:hover { filter: brightness(0.9); }
+#smallModal .btn-primary:hover { filter: brightness(0.9); }
+
+/* Secondary buttons styled */
+#basicModal .btn-secondary { background: #444; color: #fff; }
+#largeModal .btn-secondary { background: #9c27b0; color: #fff; }
+#smallModal .btn-secondary { background: #2c3e50; color: #fff; }
+
+/* Typography inside modals */
+.modal-body {
+    padding: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+.modal-footer {
+    border-top: 2px solid #dee2e6;
+}
+
+#div1 {
+    margin-bottom: 10px;
+}
+
+#submit {
+    text-align: center;
+    margin-bottom: 5px !important;
+    margin-top: 4px !important;
+    padding: 12px 20px;
+    padding-bottom: 5px !important;
+    padding-top: 5px !important;
+}
